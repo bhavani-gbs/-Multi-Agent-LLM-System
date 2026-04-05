@@ -157,10 +157,10 @@ MIT License — free to use and modify.
 
 ## 👨‍💻 Author
 
-**Your Name**
-B.Tech AIML | Your College
+**G Bhavani Shanth**
+B.Tech AIML | Woxsen University
 
-[![GitHub](https://img.shields.io/badge/GitHub-yourhandle-181717?style=flat-square&logo=github)](https://github.com/yourusername)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-yourname-0077B5?style=flat-square&logo=linkedin)](https://linkedin.com/in/yourprofile)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/bhavani-gbs)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin)](https://linkedin.com/in/bhavani-shanth-gottipalli)
 
 > ⭐ Star this repo if you found it useful!
